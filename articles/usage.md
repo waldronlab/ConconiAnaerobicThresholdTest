@@ -175,7 +175,7 @@ And this model uses only the final 5 measurements in each step:
 ``` r
 
 fitmodel(dat202301, alldata = FALSE, title = "January 2023, using only last 5 HR measurements of each step")
-#> [1] "Threshold alpha: 12.3667609360642"
+#> [1] "Threshold alpha: 12.3667609360436"
 #> [1] ""
 #> [1] "Model coefficients: Beta[0], Beta[1], Beta[2]"
 #> (Intercept)           x           w 
@@ -217,7 +217,7 @@ fitmodel(dat202309, alldata = TRUE, title = "September 2023, using all HR data")
 ``` r
 
 fitmodel(dat202309, alldata = FALSE, title = "September 2023, using only last 5 HR measurements of each step")
-#> [1] "Threshold alpha: 14.3405968989866"
+#> [1] "Threshold alpha: 14.3405968990032"
 #> [1] ""
 #> [1] "Model coefficients: Beta[0], Beta[1], Beta[2]"
 #> (Intercept)           x           w 
@@ -256,7 +256,7 @@ fitmodel(dat202201, alldata = TRUE, title = "January 2022, using all HR data")
 ``` r
 
 fitmodel(dat202201, alldata = FALSE, title = "January 2022, using only last 5 HR measurements of each step")
-#> [1] "Threshold alpha: 9.63106140240337"
+#> [1] "Threshold alpha: 9.63106140240458"
 #> [1] ""
 #> [1] "Model coefficients: Beta[0], Beta[1], Beta[2]"
 #> (Intercept)           x           w 

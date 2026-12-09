@@ -42,7 +42,7 @@ fname = system.file(file = "extdata/2023-09-15.tcx.gz", package = "ConconiAnaero
 x1 <- prepdata(gzfile(fname), startminutes = 23.8, endminutes = 40.1,
          useDeviceSpeed = FALSE)
 fitmodel(x1)
-#> [1] "Threshold alpha: 14.3405968989866"
+#> [1] "Threshold alpha: 14.3405968990032"
 #> [1] ""
 #> [1] "Model coefficients: Beta[0], Beta[1], Beta[2]"
 #> (Intercept)           x           w 
